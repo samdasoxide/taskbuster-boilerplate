@@ -3,3 +3,5 @@ __pycache__
 tb.sublime-workspace
 .coverage
 htmlcov
+config.bat
+node_modules
